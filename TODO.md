@@ -4,6 +4,10 @@
 * [ ] expose secret by-ordinal functions
 * [ ] switch to `u32` user indicies
 * [ ] make audio dynamic/weak linking opt-in (by env var? should be controlled by app?)
+* [ ] expose deadzone constants
+* [ ] provide deadzone utility functions
+* [ ] provide API for background thread driven xinput queries<br>
+      "For performance reasons, don't call XInputGetState for an 'empty' user slot every frame. We recommend that you space out checks for new controllers every few seconds instead." \[[docs.microsoft.com](https://docs.microsoft.com/en-us/windows/win32/xinput/getting-started-with-xinput)\]
 
 #### Examples
 * [ ] support keystroke events
