@@ -26,3 +26,18 @@
 * [ ] test on older xinput
 * [ ] test chatpads
 * [ ] test headsets
+
+
+
+## SDK Scanning
+
+#### API Coverage
+* [ ] Scan `#define`s
+* [ ] Map `enum { constant }`s
+* [ ] Wildcards support
+
+#### Linting Coverage
+* [ ] Teach clippy about my custom safety docs?
+* [ ] Teach clippy about missing examples?
+* [ ] Teach clippy about argument sections in doc blocks?
+* [ ] Teach clippy about `### Returns`?
