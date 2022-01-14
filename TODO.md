@@ -41,3 +41,9 @@
 * [ ] Teach clippy about missing examples?
 * [ ] Teach clippy about argument sections in doc blocks?
 * [ ] Teach clippy about `### Returns`?
+
+
+
+## Misc
+* [ ] bytemuck::TransparentWrapper ?
+* [ ] grcov -> coveralls.io ?
