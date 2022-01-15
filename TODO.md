@@ -41,8 +41,8 @@
 * [ ] Teach clippy about missing examples?
 * [ ] Teach clippy about argument sections in doc blocks?
 * [ ] Teach clippy about `### Returns`?
-
-
+* [ ] Create wasm32-wasi stdio sandboxing linters?
+* [ ] Generate coverage report based on `// SAFETY:(?! ✔️)` regexp?
 
 ## Misc
 * [ ] bytemuck::TransparentWrapper ?
