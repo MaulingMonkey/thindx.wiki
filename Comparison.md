@@ -21,3 +21,9 @@
 * ⚠️ major semver churn
 * ⚠️ basic docs only show type/fn signatures... on custom github pages
 * ❌ not yet sound
+
+
+### TODO
+
+* [ ] Table-ify comparisons?
+* [ ] Compare vs non-DirectX stuff?
