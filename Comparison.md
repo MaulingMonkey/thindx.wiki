@@ -41,7 +41,7 @@
 # Other Alternatives
 
 *   DirectX:    [winapi], [windows]
-*   SDL:        ([beryllium](https://github.com/Lokathor/beryllium), (fermium)[https://github.com/Lokathor/fermium])
+*   SDL:        ([beryllium](https://github.com/Lokathor/beryllium), [fermium](https://github.com/Lokathor/fermium))
 *   Direct3D:   [gfx-rs](https://github.com/gfx-rs/gfx)
 *   Graphics:   wgpu, webgpu, macroquad, miniquad, ...
 
