@@ -41,13 +41,16 @@
 # Other Alternatives
 
 *   DirectX:    [winapi], [windows]
-*   SDL:        ([beryllium](https://github.com/Lokathor/beryllium), [fermium](https://github.com/Lokathor/fermium))
-*   Direct3D:   [gfx-rs](https://github.com/gfx-rs/gfx)
-*   Graphics:   wgpu, webgpu, macroquad, miniquad, ...
+*   SDL:        [beryllium](https://github.com/Lokathor/beryllium), [fermium](https://github.com/Lokathor/fermium), ...
+*   Graphics:   [wgpu], [macroquad], [miniquad], [gfx-rs], ...
 
 
 
 <!-- links -->
 
+[gfx-rs]:       https://github.com/gfx-rs/gfx
+[macroquad]:    https://github.com/not-fl3/macroquad
+[miniquad]:     https://github.com/not-fl3/miniquad
 [winapi]:       http://docs.rs/winapi/
 [windows]:      https://microsoft.github.io/windows-docs-rs/doc/windows/
+[wgpu]:         https://github.com/gfx-rs/wgpu/tree/v0.12
