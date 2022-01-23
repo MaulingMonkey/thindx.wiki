@@ -13,6 +13,8 @@
 | `dxgi`       | DXGI        | Modern 3D Graphics Setup
 | `dinput`     | DirectInput | "Deprecated", but the only(?) way to access windows calibration/deadzones?
 | `dxcompiler` | [DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler) | HLSL Shader Model 6+ Compiler for Direct3D 12
+| `uwp::input`?| [Windows.Gaming.Input](https://docs.microsoft.com/en-us/uwp/api/windows.gaming.input?view=winrt-22000) | Xbox One style controller/gamepad input
+
 # Not Yet Implemented (Low Priority)
 
 ### Direct2D (`d2d`)
