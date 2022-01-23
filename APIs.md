@@ -6,8 +6,8 @@
 |              | d3dcompiler_NN.dll | HLSL Shader Model 5/earlier Compiler for Direct3D 9/10/11
 
 # Not Yet Implemented (High Priority)
-| mod          | api | description |
-| ------------ | --- | ----------- |
+| mod          | api         | description |
+| ------------ | ----------- | ----------- |
 | `d3d11`      | Direct3D 11 | Modern 3D Graphics (Mid Level, Vista SP2+)
 | `d3d12`      | Direct3D 12 | Modern 3D Graphics (Low Level)
 | `dxgi`       | DXGI        | Modern 3D Graphics Setup
