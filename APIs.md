@@ -1,9 +1,14 @@
 # Targeted
+| mod          | api                | description |
+| ------------ | ------------------ | ----------- |
+| `d3d9`       | Direct3D 9         | Older 3D Graphics (Mid Level, XP+)
+| `xinput`     | XInput             | Xbox 360 style controller/gamepad input
+|              | d3dcompiler_NN.dll | HLSL Shader Model 5/earlier Compiler for Direct3D 9/10/11
 
 # Not Yet Implemented (High Priority)
 | mod          | api | description |
 | ------------ | --- | ----------- |
-| `d3d11`      | Direct3D 11 | Modern 3D Graphics (Mid Level)
+| `d3d11`      | Direct3D 11 | Modern 3D Graphics (Mid Level, Vista SP2+)
 | `d3d12`      | Direct3D 12 | Modern 3D Graphics (Low Level)
 | `dxgi`       | DXGI        | Modern 3D Graphics Setup
 | `dinput`     | DirectInput | "Deprecated", but the only(?) way to access windows calibration/deadzones?
