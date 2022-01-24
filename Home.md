@@ -7,6 +7,7 @@
 *   <https://github.com/MaulingMonkey/thindx>
 *   CI: <https://github.com/MaulingMonkey/thindx/actions>
 *   Deps: ~~<https://deps.rs/repo/github/MaulingMonkey/thindx>~~
+    *   TODO: manual deps graph since deps.rs isn't useful?
 *   Splash: <https://maulingmonkey.com/thindx/>
 *   Coverage: <https://maulingmonkey.com/thindx/preview/coverage/>
 *   Docs: <https://maulingmonkey.com/thindx/preview/docs/thindx/>
