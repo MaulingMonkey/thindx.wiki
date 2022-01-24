@@ -1,14 +1,18 @@
 ### Published
-*   <https://docs.rs/thindx/>
-*   <https://crates.io/crates/thindx>
-*   <https://lib.rs/crates/thindx>
+*   Docs: <https://docs.rs/thindx/>
+*   Meta: <https://crates.io/crates/thindx>
+*   Meta: <https://lib.rs/crates/thindx>
 
 ### Preview
 *   <https://github.com/MaulingMonkey/thindx>
-*   <https://maulingmonkey.com/thindx/>
-*   <https://maulingmonkey.com/thindx/preview/coverage/>
-*   <https://maulingmonkey.com/thindx/preview/docs/thindx/>
+*   CI: <https://github.com/MaulingMonkey/thindx/actions>
+*   Deps: ~~<https://deps.rs/repo/github/MaulingMonkey/thindx>~~
+*   Splash: <https://maulingmonkey.com/thindx/>
+*   Coverage: <https://maulingmonkey.com/thindx/preview/coverage/>
+*   Docs: <https://maulingmonkey.com/thindx/preview/docs/thindx/>
+    *   broken links: changelog, examples, headers
+    *   awkward url
 
 ### Generic
-*   <https://github.com/MaulingMonkey/thindx/wiki>
-*   <https://github.com/MaulingMonkey/thindx/issues>
+*   Docs: <https://github.com/MaulingMonkey/thindx/wiki>
+*   Tracking: <https://github.com/MaulingMonkey/thindx/issues>
