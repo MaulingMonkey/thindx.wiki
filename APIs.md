@@ -34,7 +34,7 @@ Prefer Direct3D 11:
 
 ### D3DX
 Prefer rust stuff:
-*   D3DX is "deprecated" / excluded from windows sdk
+*   D3DX is "deprecated" / excluded from windows sdk (can't even link `d3dx9.lib` without pulling in e.g. the DirectX SDK that hasn't been updated in over a decade)
 *   Banned on some targets (windows store, xb1?)
 *   File format parsers in C++ just seems like a security issue (although cargo package spam is also a supply chain security issue?)
 
