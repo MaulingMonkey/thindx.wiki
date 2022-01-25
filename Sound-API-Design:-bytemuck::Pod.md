@@ -1,4 +1,4 @@
-I'm currently leveraging [`bytemuck::Pod`](https://docs.rs/bytemuck/latest/bytemuck/trait.Pod.html) for a lot of data sent to e.g. Direct3D index buffers.  It's so very incredibly tempting to weaken some trait boundaries for data sent to DirectX, to being merely [`Copy`](https://doc.rust-lang.org/std/marker/trait.Copy.html).  However, this would technically be unsound.  While it's hard to imagine any resulting misbehavior, it *is* possible:
+I'm currently leveraging [`bytemuck::Pod`](https://docs.rs/bytemuck/latest/bytemuck/trait.Pod.html) for a lot of data, despite said data being sent over obstensibly opaque ABI boundaries through Direct3D virtual function calls.  It's so very incredibly tempting to weaken some trait boundaries to being merely [`Copy`](https://doc.rust-lang.org/std/marker/trait.Copy.html).  However, this would technically be unsound.  While it's hard to imagine any resulting misbehavior, it's *not* impossible:
 
 ### Statically Linked Direct3D
 
