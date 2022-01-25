@@ -8,7 +8,7 @@ However, this isn't actually strictly guaranteed.  If something similar to [ANGL
 
 ### Guard Pages
 
-Direct3D generally won't be compiled with [AddressSanitizer](https://clang.llvm.org/docs/AddressSanitizer.html).  However, intrusive tools like that aren't the only option - some allocators/APIs might align the start of uninitialize data with the end of a heap page for the purpouses of helping debug heap overruns.  Reading said data would then result in an access violation / page fault.  Additionally, a perhaps more insidious killer would be stack guard pages - uninitialized stack data could theoretically avoid triggering e.g. `_chkstk` / stack growth until initialization is actually requested.
+Direct3D generally won't be compiled with [AddressSanitizer](https://clang.llvm.org/docs/AddressSanitizer.html), although a proxy version like mentioned above could be.  However, intrusive recompiles like that aren't the only option - some allocators/APIs might align the start of uninitialize data with the end of a heap page for the purpouses of helping debug heap overruns.  Reading said data would then result in an access violation / page fault.  Additionally, a perhaps more insidious killer would be stack guard pages - uninitialized stack data could theoretically avoid triggering e.g. `_chkstk` / stack growth until initialization is actually requested.
 
 ### In conclusion
 
