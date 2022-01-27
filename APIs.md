@@ -13,9 +13,14 @@
 | `dxgi`       | DXGI            | Modern 3D Graphics Setup
 | `dinput`     | DirectInput     | "Deprecated", but the only(?) way to access windows calibration/deadzones?
 | `dxcompiler` | [DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler) | HLSL Shader Model 6+ Compiler for Direct3D 12
+|              | **Lower Priority:** |
 | `uwp::input`?| [Windows.Gaming.Input](https://docs.microsoft.com/en-us/uwp/api/windows.gaming.input?view=winrt-22000) | Xbox One style controller/gamepad input
-| `d2d`        | Direct2D        | Prefer straight up Direct3D?  Or GDI?
-| `dcompute`   | DirectCompute   | I have no need for GPGPU honestly
+| `dsound`?    | DirectSound     | XInput headset interop?
+| `dwrite`?    | DirectWrite     | Alternatives: many (Uniscribe?)
+| `dxr`?       |
+| `xact3`?     |
+| `d2d`?       | Direct2D        | Prefer straight up Direct3D?  Or GDI?
+| `dcompute`?  | DirectCompute   | I have no need for GPGPU honestly
 
 # Out of Scope
 
