@@ -5,23 +5,17 @@
 | `xinput`         | XInput             | Xbox 360 style controller/gamepad input
 | `d3d::Compiler`  | d3dcompiler_NN.dll | HLSL Shader Model 5/earlier Compiler for Direct3D 9/10/11
 
-# Not Yet Implemented (High Priority)
-| mod          | api         | description |
-| ------------ | ----------- | ----------- |
-| `d3d11`      | Direct3D 11 | Modern 3D Graphics (Mid Level, Vista SP2+)
-| `d3d12`      | Direct3D 12 | Modern 3D Graphics (Low Level)
-| `dxgi`       | DXGI        | Modern 3D Graphics Setup
-| `dinput`     | DirectInput | "Deprecated", but the only(?) way to access windows calibration/deadzones?
+# Not Yet Implemented
+| mod          | api             | description |
+| ------------ | --------------- | ----------- |
+| `d3d11`      | Direct3D 11     | Modern 3D Graphics (Mid Level, Vista SP2+)
+| `d3d12`      | Direct3D 12     | Modern 3D Graphics (Low Level)
+| `dxgi`       | DXGI            | Modern 3D Graphics Setup
+| `dinput`     | DirectInput     | "Deprecated", but the only(?) way to access windows calibration/deadzones?
 | `dxcompiler` | [DirectX Shader Compiler](https://github.com/microsoft/DirectXShaderCompiler) | HLSL Shader Model 6+ Compiler for Direct3D 12
 | `uwp::input`?| [Windows.Gaming.Input](https://docs.microsoft.com/en-us/uwp/api/windows.gaming.input?view=winrt-22000) | Xbox One style controller/gamepad input
-
-# Not Yet Implemented (Low Priority)
-
-### Direct2D (`d2d`)
-*   Prefer straight up Direct3D?  Or GDI?
-
-### DirectCompute
-*   I have no need for GPGPU honestly
+| `d3d`        | Direct2D        | Prefer straight up Direct3D?  Or GDI?
+| `dcompute`   | DirectCompute   | I have no need for GPGPU honestly
 
 # Out of Scope
 
