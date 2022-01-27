@@ -2,7 +2,7 @@
 
 #### API
 * [ ] expose secret by-ordinal functions
-* [ ] switch to `u32` user indicies
+* [x] switch to `u32` user indicies
 * [ ] make audio dynamic/weak linking opt-in (by env var? should be controlled by app?)
 * [x] expose deadzone constants
 * [x] ~~provide deadzone utility functions~~ exposed constants instead
@@ -34,7 +34,7 @@
 #### API Coverage
 * [x] Scan `#define`s
 * [x] Map `enum { constant }`s
-* [ ] Wildcards support
+* [x] ~~Wildcards support~~ Footgun
 
 #### Linting Coverage
 * [ ] Teach clippy about my custom safety docs?
@@ -46,4 +46,4 @@
 
 ## Misc
 * [ ] bytemuck::TransparentWrapper ?
-* [ ] grcov -> coveralls.io ?
+* [x] ~~grcov -> coveralls.io ?~~ **-> gh-pages**
