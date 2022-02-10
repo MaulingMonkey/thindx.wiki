@@ -17,3 +17,10 @@
 ### Generic
 *   Docs: <https://github.com/MaulingMonkey/thindx/wiki>
 *   Tracking: <https://github.com/MaulingMonkey/thindx/issues>
+
+### Resources & References
+* <https://walbourn.github.io/legacy-d3dx-on-nuget/>
+* <https://walbourn.github.io/hlsl-fxc-and-d3dcompile/>
+* <https://github.com/walbourn/walbourn.github.io>
+* <https://github.com/microsoft/DirectXShaderCompiler>
+* <http://shanekirk.com/2015/10/a-brief-history-of-windows-audio-apis/>
