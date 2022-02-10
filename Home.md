@@ -24,3 +24,6 @@
 * <https://github.com/walbourn/walbourn.github.io>
 * <https://github.com/microsoft/DirectXShaderCompiler>
 * <http://shanekirk.com/2015/10/a-brief-history-of-windows-audio-apis/>
+* <https://www.microsoft.com/en-us/download/details.aspx?id=6812>
+* <https://en.wikipedia.org/wiki/SlimDX>
+* <https://code.google.com/archive/p/slimdx/>
