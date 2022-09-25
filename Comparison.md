@@ -25,13 +25,13 @@
 
 # Comparison Table
 
-| category  | thindx                                         | [winapi]                                  | [windows]              |
-| --------- | ---------------------------------------------- | ----------------------------------------- | ---------------------- |
-| docs      | ✔️ [artisinal](https://docs.rs/thindx/) \[1\] | ⚠️ [api shape](http://docs.rs/winapi/)    | ⚠️ [api shape, no ~~docs.rs~~](https://microsoft.github.io/windows-docs-rs/doc/windows/)  |
-| semver    | ⚠️ major churn                                | ✔️ stable 0.3.x                           | ⚠️ major churn        |
-| safety    | ✔️ lots \[2\]                                 | ❌ none                                   | ⚠️ not for DirectX    |
-| soundness | ❌ unsound                                    | ⚠️ 100% `unsafe`                          | ❌ unsound            |
-| bloat     | ⚠️ safety checks                              | ✔️ lean                                   | ⚠️ conversion traits  |
+| category  | thindx                                         | [winapi]                                  | [windows]              | [windows-sys] |
+| --------- | ---------------------------------------------- | ----------------------------------------- | ---------------------- | ------------- |
+| docs      | ✔️ [artisinal](https://docs.rs/thindx/) \[1\] | ⚠️ [api shape](http://docs.rs/winapi/)    | ⚠️ [api shape, no ~~docs.rs~~](https://microsoft.github.io/windows-docs-rs/doc/windows/)  | ⚠️ [api shape](http://docs.rs/windows-sys/) |
+| semver    | ⚠️ major churn                                | ✔️ stable 0.3.x                           | ⚠️ major churn        | ⚠️ major churn        |
+| safety    | ✔️ lots \[2\]                                 | ❌ none                                   | ⚠️ not for DirectX    | ❌ none               |
+| soundness | ❌ unsound                                    | ⚠️ 100% `unsafe`                          | ❌ unsound            | ⚠️ 100% `unsafe`      |
+| bloat     | ⚠️ safety checks                              | ✔️ lean                                   | ⚠️ conversion traits  | ⚠️ too lean: COM ptrs are void*
 
 *   \[1\]:  docs, examples, crosslinks to <https://docs.microsoft.com/>
 *   \[2\]:  safe fns everywhere possible and reasonable + safer abstractions than raw FFI even when `unsafe` is required
@@ -53,4 +53,5 @@
 [miniquad]:     https://github.com/not-fl3/miniquad
 [winapi]:       http://docs.rs/winapi/
 [windows]:      https://microsoft.github.io/windows-docs-rs/doc/windows/
+[windows-sys]:  http://docs.rs/windows-sys/
 [wgpu]:         https://github.com/gfx-rs/wgpu/tree/v0.12
