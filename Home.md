@@ -27,3 +27,7 @@
 * <https://www.microsoft.com/en-us/download/details.aspx?id=6812>
 * <https://en.wikipedia.org/wiki/SlimDX>
 * <https://code.google.com/archive/p/slimdx/>
+* Legacy DirectX SDKs
+    * [June 2010](https://www.microsoft.com/en-us/download/details.aspx?id=6812)
+    * ❌ Unverified beyond this point ❌
+    * ❌ [March 2008](https://download.microsoft.com/download/d/b/9/db9153aa-4419-4a06-a1f1-aafd7944f453/dxsdk_march2008.exe)
