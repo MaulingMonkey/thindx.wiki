@@ -4,6 +4,7 @@
 | `d3d9`           | Direct3D 9         | Older 3D Graphics (Mid Level, XP+)
 | `xinput`         | XInput             | Xbox 360 style controller/gamepad input
 | `d3d::Compiler`  | d3dcompiler_NN.dll | HLSL Shader Model 5/earlier Compiler for Direct3D 9/10/11
+| `xaudio2`        | xaudio2_9.dll      | XAudio2 sound APIs
 
 # Not Yet Implemented
 | mod          | api             | description |
